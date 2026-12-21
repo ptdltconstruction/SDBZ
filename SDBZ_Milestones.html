@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>SDBZ Milestones</title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+margin:20px;
+background:#fff9c4;
+}
+
+.home-btn{
+    position:fixed;
+    top:15px;
+    left:15px;
+    background:#1976d2;
+    color:white;
+    border:none;
+    border-radius:8px;
+    padding:10px 15px;
+    font-weight:bold;
+    z-index:1000;
+}
+
+.back-btn{
+    position:fixed;
+    top:15px;
+    right:15px;
+    background:#388e3c;
+    color:white;
+    border:none;
+    border-radius:8px;
+    padding:10px 15px;
+    font-weight:bold;
+    z-index:1000;
+}
+
+h1{
+    text-align:center;
+    color:#003366;
+    margin-top:10px;
+}
+
+table{
+border-collapse:collapse;
+background:white;
+width:auto;
+margin: 0 auto;
+table-layout:auto;
+}
+
+th{
+    background:#003366;
+    color:white;
+    top:0;
+    z-index:100;
+}
+
+th,
+td{
+    border:1px solid #999;
+    padding:3px 3px;
+    text-align:center;
+    white-space:nowrap;
+}
+
+th:first-child,
+td.desc{
+background:#003366;
+color:white;    
+text-align:center;
+font-weight:bold;
+min-width:130px;
+white-space:normal;
+}
+
+.panel-col{
+    width:130px;
+    min-width:130px;
+    max-width:130px;
+}
+
+.pending{
+    background:#ffcccc;
+}
+
+.completed{
+    background:#c6efce;
+}
+
+</style>
+</head>
+
+<body>
+
+<button class="home-btn" onclick="location.href='corridor.html'">
+🏠 Home
+</button>
+<button class="back-btn" onclick="location.href='SDBZ.html'">
+⬅ Back
+</button>
+
+<h1>SDBZ Milestones</h1>
+<table>
+<tr>
+<th>Equipment</th>
+<th class="panel-col">Commissioning</th>
+<th class="panel-col">EIG</th>
+<th class="panel-col">CMRS</th>
+<th class="panel-col">ROD</th>
+</tr>
+
+<tr><td class='desc'>ACDB</td><td class='completed'>27-Oct-2026</td><td rowspan="13">Pending</td><td rowspan="15">Pending</td><td rowspan="15">Pending</td></tr>
+<tr><td class='desc'>FCBC</td><td>Pending</td></tr>
+<tr><td class='desc'>Battery Bank</td><td class='completed'>31-Oct-2026</td></tr>
+<tr><td class='desc'>DCDB</td><td class='completed'>31-Oct-2026</td></tr>
+<tr><td class='desc'>CB-1</td><td>Pending</td></tr>
+<tr><td class='desc'>ATCB-1</td><td>Pending</td></tr>
+<tr><td class='desc'>BC</td><td>Pending</td></tr>
+<tr><td class='desc'>CB-2</td><td>Pending</td></tr>
+<tr><td class='desc'>ATCB-2</td><td>Pending</td></tr>
+<tr><td class='desc'>CB-L</td><td>Pending</td></tr>
+<tr><td class='desc'>AT-1</td><td>Pending</td></tr>
+<tr><td class='desc'>AT-2</td><td>Pending</td></tr>
+<tr><td class='desc'>RTU</td><td>Pending</td></tr>
+</table>
+
+</body>
+</html>

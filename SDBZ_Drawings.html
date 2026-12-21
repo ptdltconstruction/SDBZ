@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>SDBZ Drawings</title>
+<style>
+body{font-family:Arial,sans-serif;background:#fff9c4;margin:0;text-align:center}
+.home-btn{position:fixed;top:15px;left:15px;background:#1976d2;color:#fff;border:none;border-radius:8px;padding:10px 15px;font-weight:bold;z-index:1000}
+.back-btn{position:fixed;top:15px;right:15px;background:#388e3c;color:#fff;border:none;border-radius:8px;padding:10px 15px;font-weight:bold;z-index:1000}
+.container{position:relative;width:453px;height:476px;margin:5px auto;background:url('SDBZ Layout.png') no-repeat center center;background-size:453px 476px;}
+.eq{position:absolute;background:rgba(25,118,210,.88);color:#fff;border:none;border-radius:6px;padding:6px 10px;font-size:12px;font-weight:bold;cursor:pointer}
+.ais{left:145px;top:140px}.rtu{left:177px;top:380px}.acdb{left:-13px;top:425px}.dcdb{left:-13px;top:370px}.battery{left:395px;top:405px}.bc{left:296px;top:368px}.at1{left:265px;top:-2px}.at2{left:98px;top:-2px}.sld{left:40px;top:440px}.cs{left:90px;top:440px}.ics{left:205px;top:440px}
+
+.battery{
+    transform: rotate(90deg);
+    transform-origin: center center;
+}
+
+.acdb,
+.dcdb{
+    transform: rotate(-90deg);
+    transform-origin: center center;
+}
+</style>
+</head>
+<body>
+<button class='home-btn' onclick="location.href='corridor.html'">🏠 Home</button>
+<button class='back-btn' onclick="location.href='SDBZ.html'">⬅ Back</button>
+<h2>SDBZ Drawings</h2>
+<div class='container'>
+<button class='eq rtu' onclick="window.open('https://drive.google.com/file/d/1YXaz2o9dIy1L8FJv4pTpbl_OH_FCH_iQ/view?usp=drive_link','_blank')">RTU</button>
+<button class='eq ais' onclick="window.open('https://drive.google.com/file/d/1B1BA7AFWcjmbTLTkXCAZlcWg67Fj16fv/view?usp=drive_link','_blank')">33 kV AIS SWITCHGEAR</button>
+<button class='eq acdb' onclick="window.open('https://drive.google.com/file/d/1Wcp119_bpOUF3xsaYpQZi4E9oAQugyvw/view?usp=drive_link','_blank')">ACDB</button>
+<button class='eq dcdb' onclick="window.open('https://drive.google.com/file/d/11RYELD4uHLCUA_hJfiMt06I4MA8rzMMj/view?usp=drive_link','_blank')">DCDB</button>
+<button class='eq battery' onclick="window.open('https://drive.google.com/file/d/1eeJ3PGLig1c3M8G-FZjD08b5sr-CSo_z/view?usp=drive_link','_blank')">BATTERY</button>
+<button class='eq bc' onclick="window.open('https://drive.google.com/file/d/1sx5MXdM_CUjUeV3bsdWFfmH_uJ_hnPRn/view?usp=drive_link','_blank')">BATTERY<br>CHARGER</button>
+<button class='eq at1' onclick="window.open('https://drive.google.com/file/d/1MhWsBjApAFXVBFEoHrfeygqfmstWyy8_/view?usp=drive_link','_blank')">AT-1</button>
+<button class='eq at2' onclick="window.open('https://drive.google.com/file/d/1MhWsBjApAFXVBFEoHrfeygqfmstWyy8_/view?usp=drive_link','_blank')">AT-2</button>
+<button class='eq sld' onclick="window.open('https://drive.google.com/file/d/1YtgINAmknO6vyHRxoHTIXGqnyqIRaPOm/view?usp=drive_link','_blank')">SLD</button>
+<button class='eq cs' onclick="window.open('https://drive.google.com/file/d/1oLqjc_H11BmObvv_psUJ9DcYl-Xm1hAV/view?usp=drive_link','_blank')">Cable Schedule</button>
+<button class='eq ics' onclick="window.open('https://docs.google.com/spreadsheets/d/1vJuy54teiWk1E7w_B0__2fHuk-I0Yody/edit?usp=drive_link&ouid=116005840117591599858&rtpof=true&sd=true','_blank')">Interconnection Cable Schedule</button>
+</div>
+</body>
+</html>

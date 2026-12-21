@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>SDBZ Testing Status</title>
+
+<style>
+
+body{
+    font-family:Arial,sans-serif;
+    margin:20px;
+    background:#fff9c4;
+}
+
+.home-btn{
+    position:fixed;
+    top:15px;
+    left:15px;
+    background:#1976d2;
+    color:white;
+    border:none;
+    border-radius:8px;
+    padding:10px 15px;
+    font-weight:bold;
+    z-index:1000;
+}
+
+.back-btn{
+    position:fixed;
+    top:15px;
+    right:15px;
+    background:#388e3c;
+    color:white;
+    border:none;
+    border-radius:8px;
+    padding:10px 15px;
+    font-weight:bold;
+    z-index:1000;
+}
+
+h1{
+    text-align:center;
+    color:#003366;
+    margin-top:10px;
+}
+
+.page-container{
+    display:flex;
+    align-items:flex-start;
+    gap:25px;
+}
+
+.table-container{
+    flex:0 0 auto;
+}
+
+table{
+    border-collapse:collapse;
+    background:white;
+    width:auto;
+    table-layout:auto;
+}
+
+th{
+    background:#003366;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+th,
+td{
+    border:1px solid #999;
+    padding:0.14px 2px;
+    text-align:center;
+    white-space:nowrap;
+}
+
+th:first-child,
+td.desc{
+background:#003366;
+color:white;    
+text-align:center;
+font-weight:bold;
+min-width:260px;
+white-space:normal;
+}
+
+.panel-col{
+    width:95px;
+    min-width:95px;
+    max-width:95px;
+}
+
+.pending{
+    background:#ffcccc;
+}
+
+.progress{
+    background:#fff2cc;
+}
+
+.completed{
+    background:#c6efce;
+}
+
+.legend-panel{
+    position:sticky;
+    top:20px;
+
+    width:190px;
+
+    background:white;
+    border:1px solid #d0d0d0;
+    border-radius:10px;
+
+    padding:14px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.12);
+
+    height:fit-content;
+}
+
+.legend-panel h3{
+    margin:0 0 10px 0;
+    color:#1f4e78;
+}
+
+.legend-item{
+    display:flex;
+    align-items:center;
+    margin-bottom:10px;
+}
+
+.legend-box{
+    width:18px;
+    height:18px;
+    border:1px solid #666;
+    margin-right:8px;
+}
+
+.legend-pending{
+    background:#ffcccc;
+}
+
+.legend-progress{
+    background:#fff2cc;
+}
+
+.legend-completed{
+    background:#c6efce;
+}
+
+</style>
+</head>
+
+<body>
+
+<button class="home-btn" onclick="location.href='corridor.html'">
+🏠 Home
+</button>
+
+<button class="back-btn" onclick="location.href='SDBZ.html'">
+⬅ Back
+</button>
+
+<h1>SDBZ Testing Status</h1>
+
+<div class="page-container">
+
+    <div class="table-container">
+
+        <table>
+
+            <tr>
+                <th>Description</th>
+                <th class="panel-col">P1<br>CB-1</th>
+                <th class="panel-col">P2<br>ATCB-1</th>
+                <th class="panel-col">P3<br>BC</th>
+                <th class="panel-col">P3A<br>TC</th>
+                <th class="panel-col">P4<br>CB-2</th>
+                <th class="panel-col">P5<br>ATCB-2</th>
+                <th class="panel-col">P6<br>CB-L</th>
+            </tr>
+
+<tr><td class='desc'>Interpanel Wiring</td><td class="completed" colspan='7'>Interpanel Wiring</td></tr>
+
+<tr><td class='desc'>Busbar Testing</td><td class="completed" colspan='7'>CRM, IR, HV</td></tr>
+
+<tr><td class='desc'>Circuit Breaker Testing</td><td class="completed">CB</td><td class="completed">CB</td><td class="completed">CB</td><td></td><td class="completed">CB</td><td class="completed">CB</td><td class="completed">CB</td></tr>
+
+<tr><td class='desc'>Current Transformer Testing</td><td class="completed">CT</td><td class="completed">CT</td><td class="completed">CT</td><td></td><td class="completed">CT</td><td class="completed">CT</td><td class="completed">CT</td></tr>
+
+<tr><td class='desc'>Potential Transformer Testing</td><td class="completed">LPT</td><td></td><td></td><td></td><td class="completed">LPT</td><td></td><td class="completed">LPT</td></tr>
+
+<tr><td class='desc'rowspan="3">Meter Testing</td><td class="completed">Ammeter</td><td class="completed">Ammeter</td><td></td><td></td><td class="completed">Ammeter</td><td class="completed">Ammeter</td><td class="completed">Ammeter</td></tr>
+<tr><td class="completed">Voltmeter</td><td></td><td></td><td></td><td class="completed">Voltmeter</td><td></td><td class="completed">Voltmeter</td></tr>
+<tr><td></td><td class="completed">Energy Meter</td><td></td><td></td><td></td><td class="completed">Energy Meter</td><td></td></tr>
+
+<tr><td class='desc'rowspan="2">Relay Configuration</td><td class="completed">OCEF</td><td class="completed">OCEF</td><td class="completed">OCEF</td><td></td><td class="completed">OCEF</td><td class="completed">OCEF</td><td class="completed">OCEF</td></tr>
+<tr><td class="completed">87L</td><td></td><td></td><td></td><td class="completed">87L</td><td></td><td class="completed">87L</td></tr>
+
+<tr><td class='desc'>Logic Preparation</td><td class="completed">Logic</td><td class="completed">Logic</td><td class="completed">Logic</td><td></td><td class="completed">Logic</td><td class="completed">Logic</td><td class="completed">Logic</td></tr>
+
+<tr><td class='desc'rowspan="2">Relay Testing</td><td class="completed">OCEF</td><td class="completed">OCEF</td><td class="completed">OCEF</td><td></td><td class="completed">OCEF</td><td class="completed">OCEF</td><td class="completed">OCEF</td></tr>
+<tr><td class="completed">87L</td><td></td><td></td><td></td><td class="completed">87L</td><td></td><td class="completed">87L</td></tr>
+
+<tr><td class='desc'>Local Interlock Testing</td><td class="completed">Interlock</td><td class="completed">Interlock</td><td class="completed">Interlock</td><td></td><td class="completed">Interlock</td><td class="completed">Interlock</td><td class="completed">Interlock</td></tr>
+
+<tr><td class='desc'rowspan="2">.cid File Generation</td><td class="pending">OCEF</td><td class="pending">OCEF</td><td class="pending">OCEF</td><td></td><td class="pending">OCEF</td><td class="pending">OCEF</td><td class="pending">OCEF</td></tr>
+<tr><td class="pending">87L</td><td></td><td></td><td></td><td class="pending">87L</td><td></td><td class="pending">87L</td></tr>
+
+<tr><td class='desc'>SCADA Signal & Interlock Testing</td><td class="pending">Signal Test</td><td class="pending">Signal Test</td><td class="pending">Signal Test</td><td></td><td class="pending">Signal Test</td><td class="pending">Signal Test</td><td class="pending">Signal Test</td></tr>
+
+<tr><td class='desc'>33 kV Cable Testing</td><td class="completed">HT Cable</td><td class="completed">HT Cable</td><td></td><td></td><td class="pending">HT Cable</td><td class="completed">HT Cable</td><td class="completed">HT Cable</td></tr>
+
+<tr><td class='desc'>Auxiliary Transformer Testing</td><td></td><td class="completed">AT-1</td></td><td></td><td></td><td><td class="completed">AT-2</td><td></td></tr>
+
+<tr><td class='desc'>RTU SAT</td><td class="pending" colspan='7'>RTU SAT</td></tr>
+
+<tr><td class='desc'>Battery Charger SAT</td><td class="pending" colspan='7'>Battery Charger SAT</td></tr>
+
+<tr><td class='desc'>Battery Bank SAT</td><td class="completed" colspan='7'>Battery Bank SAT</td></tr>
+
+<tr><td class='desc'>Earthing Test</td><td class="pending" colspan='7'>Earthing Test</td></tr>
+
+        </table>
+
+    </div>
+
+    <div class="legend-panel">
+
+        <h3>Legends</h3>
+
+        <div class="legend-item">
+            <span class="legend-box legend-pending"></span>
+            Pending
+        </div>
+
+        <div class="legend-item">
+            <span class="legend-box legend-progress"></span>
+            Under Progress
+        </div>
+
+        <div class="legend-item">
+            <span class="legend-box legend-completed"></span>
+            Completed
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
